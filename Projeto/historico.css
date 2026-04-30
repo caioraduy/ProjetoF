@@ -1,0 +1,187 @@
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100%;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #edf7f4;
+    color: #17323a;
+}
+
+.app-header {
+    height: 64px;
+    padding: 0 34px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #17323a;
+    color: #ffffff;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+}
+
+.user-area {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    font-size: 15px;
+}
+
+.btn-sair {
+    text-decoration: none;
+    background: #ff7a59;
+    color: #ffffff;
+    padding: 9px 14px;
+    border-radius: 999px;
+    font-weight: bold;
+}
+
+.main-container {
+    min-height: calc(100vh - 64px);
+    padding: 34px 34px 82px;
+}
+
+.historico-card {
+    background: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 14px 32px rgba(23, 50, 58, 0.12);
+    overflow: hidden;
+}
+
+.historico-header {
+    padding: 22px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    background: #fff5e8;
+    border-bottom: 1px solid #f1dec5;
+}
+
+.historico-header h2 {
+    margin: 0;
+    color: #17323a;
+    font-size: 25px;
+}
+
+.historico-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.btn-voltar {
+    display: inline-block;
+    text-decoration: none;
+    padding: 10px 15px;
+    border-radius: 999px;
+    background: #ffffff;
+    color: #17323a;
+    border: 2px solid #d7ece7;
+    font-weight: bold;
+}
+
+.btn-voltar:hover {
+    border-color: #19a98c;
+}
+
+.btn-zerar {
+    border: none;
+    padding: 12px 16px;
+    border-radius: 999px;
+    background: #ff7a59;
+    color: #ffffff;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-zerar:hover {
+    background: #df5b3a;
+}
+
+.historico-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #ffffff;
+}
+
+.historico-table th {
+    padding: 15px;
+    background: #17323a;
+    color: #ffffff;
+    text-align: left;
+    font-size: 14px;
+    text-transform: uppercase;
+}
+
+.historico-table td {
+    padding: 15px;
+    border-bottom: 1px solid #e4efec;
+    color: #17323a;
+}
+
+.historico-table tr:nth-child(even) td {
+    background: #f7fcfa;
+}
+
+.historico-table tr:hover td {
+    background: #fff5e8;
+}
+
+.app-footer {
+    position: fixed;
+    left: 0;
+    bottom: 10px;
+    width: 100%;
+    text-align: center;
+    color: #426169;
+    font-size: 14px;
+}
+
+@media (max-width: 700px) {
+    .app-header {
+        padding: 0 16px;
+    }
+
+    .logo {
+        font-size: 18px;
+    }
+
+    .user-area {
+        font-size: 14px;
+    }
+
+    .main-container {
+        padding: 24px 16px 82px;
+    }
+
+    .historico-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .historico-actions {
+        width: 100%;
+    }
+
+    .btn-voltar,
+    .btn-zerar {
+        flex: 1;
+        text-align: center;
+    }
+
+    .historico-table {
+        display: block;
+        overflow-x: auto;
+    }
+}
